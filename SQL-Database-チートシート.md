@@ -1,5 +1,7 @@
 SQL Database v12 の基本機能
+
 • SQL Database V12 の新機能
+
 https://azure.microsoft.com/ja-jp/documentation/articles/sql-database-v12-whats-new/
 
 SQL Server 2016 Core
